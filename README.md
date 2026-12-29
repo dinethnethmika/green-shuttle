@@ -1,7 +1,7 @@
 > [!NOTE]
-> **Green Shuttle 1.0 · Original university project**
+> **Green Shuttle · Original university project (v1.0)**
 >
-> Visit **[Green Shuttle 2.0](https://github.com/dinethnethmika/green-shuttle)** for the current version, including driver applications, ticket codes and separate trip histories. This archive preserves the original code and team credits. The setup instructions and demo link below refer to the first version.
+> Visit **[Green Shuttle 2.0](https://github.com/dinethnethmika/green-shuttle-2.0)** for the current version, including driver applications, ticket codes and separate trip histories. This archive preserves the original code and team credits. The setup instructions and demo link below refer to the first version.
 
 # 🚌 Green Shuttle - University Transport Management System
 
