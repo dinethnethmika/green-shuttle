@@ -1,3 +1,8 @@
+> [!NOTE]
+> **Green Shuttle 1.0 · Original university project**
+>
+> Visit **[Green Shuttle 2.0](https://github.com/dinethnethmika/green-shuttle)** for the current version, including driver applications, ticket codes and separate trip histories. This archive preserves the original code and team credits. The setup instructions and demo link below refer to the first version.
+
 # 🚌 Green Shuttle - University Transport Management System
 
 **Green Shuttle** is a comprehensive web-based application designed to streamline university transport services. It allows students to view bus schedules, book seats in real-time, and receive email confirmations, while providing drivers with a dashboard to view upcoming trips .
